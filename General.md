@@ -1,1 +1,0 @@
-![](https://www.google.com/search?q=lsu+eye+tiger&rlz=1C1CHBF_enUS928US928&sxsrf=ALeKk00U8yUOJvELN1aw588U_m6V5EandA:1612384393920&tbm=isch&source=iu&ictx=1&fir=WJkOsdr9BCqJ_M%252C5KfUk4wp0QVsGM%252C_&vet=1&usg=AI4_-kS438eWiMR-e6NuYwz2_s2H6g6CsQ&sa=X&ved=2ahUKEwiXt6n4x87uAhXBHc0KHZMwCGsQ9QF6BAgMEAE&biw=1920&bih=912#imgrc=dXKmhLVjDpNpBM)
