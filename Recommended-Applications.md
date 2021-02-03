@@ -7,9 +7,9 @@
 <h1>Development Tools We Can Help With</h1>
 <p>These are tools we are familiar with and can answer questions if an error occurs.</p>
 
-<h2><u>Java Swing</u></h2>
+<h2><u>Oracle Java</u></h2>
 <p>Swing is a GUI widget toolkit for Java. It is part of Oracle's Java Foundation Classes – an API for providing a graphical user interface for Java programs. Swing was developed to provide a more sophisticated set of GUI components than the earlier Abstract Window Toolkit.</p>
-<a href="https://www.oracle.com/java/technologies/javase-downloads.html">Included in Java Standard Edition</a>
+<a href="https://www.oracle.com/java/technologies/javase-downloads.html">Oracle Java</a>
 
 <h2><u>Godot Game Engine</u></h2>
 <p>Godot is a 2D and 3D, cross-platform, free and open-source game engine released under the MIT license. It was initially developed by Juan Linietsky and Ariel Manzur for several companies in Latin America prior to its public release.</p>
